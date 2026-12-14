@@ -1,86 +1,86 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-14",
  "kpi": {
-  "total": 923,
-  "accept": 699,
-  "close": 627,
-  "zhuangu": 13106.0
+  "total": 942,
+  "accept": 718,
+  "close": 660,
+  "zhuangu": 13285.0
  },
  "center": {
   "name": "中心整体",
-  "total": 923,
-  "accept": 699,
-  "close": 627,
-  "rate": 0.7573,
-  "closeRate": 0.6793
+  "total": 942,
+  "accept": 718,
+  "close": 660,
+  "rate": 0.7622,
+  "closeRate": 0.7006
  },
  "admins": [
   {
    "name": "李力",
-   "total": 91,
-   "accept": 76,
-   "close": 59,
-   "rate": 0.8352,
-   "closeRate": 0.6484
+   "total": 95,
+   "accept": 79,
+   "close": 66,
+   "rate": 0.8316,
+   "closeRate": 0.6947
   },
   {
    "name": "孙志祥",
-   "total": 167,
-   "accept": 138,
-   "close": 123,
-   "rate": 0.8263,
-   "closeRate": 0.7365
+   "total": 172,
+   "accept": 143,
+   "close": 134,
+   "rate": 0.8314,
+   "closeRate": 0.7791
   },
   {
    "name": "丰中山",
-   "total": 114,
-   "accept": 92,
-   "close": 87,
-   "rate": 0.807,
-   "closeRate": 0.7632
+   "total": 115,
+   "accept": 93,
+   "close": 88,
+   "rate": 0.8087,
+   "closeRate": 0.7652
   },
   {
    "name": "蒋志昭",
-   "total": 151,
-   "accept": 118,
-   "close": 109,
-   "rate": 0.7815,
-   "closeRate": 0.7219
+   "total": 153,
+   "accept": 122,
+   "close": 118,
+   "rate": 0.7974,
+   "closeRate": 0.7712
   },
   {
    "name": "曹毅",
-   "total": 125,
-   "accept": 91,
-   "close": 83,
-   "rate": 0.728,
-   "closeRate": 0.664
+   "total": 129,
+   "accept": 94,
+   "close": 87,
+   "rate": 0.7287,
+   "closeRate": 0.6744
   },
   {
    "name": "刘益锴",
-   "total": 169,
-   "accept": 115,
-   "close": 101,
-   "rate": 0.6805,
-   "closeRate": 0.5976
+   "total": 170,
+   "accept": 117,
+   "close": 102,
+   "rate": 0.6882,
+   "closeRate": 0.6
   },
   {
    "name": "陈凌",
-   "total": 106,
-   "accept": 69,
+   "total": 108,
+   "accept": 70,
    "close": 65,
-   "rate": 0.6509,
-   "closeRate": 0.6132
+   "rate": 0.6481,
+   "closeRate": 0.6019
   }
  ],
  "gz": {
-  "totalAmount": 10946.3,
-  "totalRate": 0.7689,
-  "monthAmount": 76.7
+  "totalAmount": 10888.7,
+  "totalRate": 0.7653,
+  "monthAmount": 412.1
  },
  "zg": {
-  "zhuanguAmount": 17982.0,
-  "zhuanguDone": 13106.0,
-  "zhuanguRate": 0.7288,
-  "monthAmount": 0.0
+  "zhuanguAmount": 18263.2,
+  "zhuanguDone": 13285.0,
+  "zhuanguRate": 0.7274,
+  "monthAmount": 179.0
  }
 }
